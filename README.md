@@ -1,6 +1,30 @@
 # IDR AI Backend
 
-AI-powered independent dispute resolution prediction service using OpenAI and historical case analysis.
+## Project Overview
+
+**IDR AI Backend** is an intelligent dispute resolution prediction service that powers the IDR AI Dashboard. It provides AI-powered analytics and predictions for independent dispute resolution cases using OpenAI's advanced language models combined with historical case data analysis.
+
+### Core Functionality
+- **AI Prediction Engine**: Uses OpenAI GPT models to analyze and predict dispute resolution outcomes
+- **Case Data Processing**: Processes complex healthcare dispute cases with multiple attributes
+- **Historical Analysis**: Analyzes patterns from historical case data to improve predictions
+- **RESTful API**: Provides clean, well-documented endpoints for frontend consumption
+- **CORS Support**: Configured for secure cross-origin communication with frontend
+
+### Key Features
+- Intelligent case outcome prediction
+- Comprehensive case analysis and insights
+- Health monitoring and status endpoints
+- Error handling and logging
+- Mock AI fallback for development without API keys
+
+## Tech Stack
+- **Runtime**: Node.js
+- **Framework**: Express
+- **Language**: TypeScript
+- **AI Provider**: OpenAI API
+- **Development**: TSX (TypeScript watcher)
+- **Additional**: CORS, dotenv
 
 ## Setup
 
